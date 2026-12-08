@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv><channel id="Sky.Thriller.HD.uk">
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4062.png" />
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4062.png" />
+<tv><channel id="Sky.ScFi/HorHD.uk">
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4017.png" />
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4017.png" />
     <url>http://www.sky.com</url>
-    <display-name lang="en">Sky Thriller HD</display-name>
+    <display-name lang="en">Sky ScFi/HorHD</display-name>
   </channel>
   <channel id="Sky.Cinema.Hits.HD.uk">
     <icon src="https://cdn.tv-guide.future.sensi.link/images/channel/1be50627-1688-54a7-a314-dc256342c67a/logo.png" />
@@ -11,11 +11,23 @@
     <url>http://www.whattowatch.com_uk</url>
     <display-name lang="en">Sky Cinema Hits HD</display-name>
   </channel>
+  <channel id="Sky.Premiere.uk">
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1409.png" />
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1409.png" />
+    <url>http://www.sky.com</url>
+    <display-name lang="en">Sky Premiere</display-name>
+  </channel>
   <channel id="Sky.Cinema.Select.uk">
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4020.png" />
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4020.png" />
     <url>http://www.sky.com</url>
     <display-name lang="en">Sky Cinema Select</display-name>
+  </channel>
+  <channel id="Sky.Thriller.HD.uk">
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4062.png" />
+    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4062.png" />
+    <url>http://www.sky.com</url>
+    <display-name lang="en">Sky Thriller HD</display-name>
   </channel>
   <channel id="Sky.Action.uk">
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1001.png" />
@@ -23,123 +35,6 @@
     <url>http://www.sky.com</url>
     <display-name lang="en">Sky Action</display-name>
   </channel>
-  <channel id="Sky.ScFi/HorHD.uk">
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4017.png" />
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4017.png" />
-    <url>http://www.sky.com</url>
-    <display-name lang="en">Sky ScFi/HorHD</display-name>
-  </channel>
-  <channel id="Sky.Premiere.uk">
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1409.png" />
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1409.png" />
-    <url>http://www.sky.com</url>
-    <display-name lang="en">Sky Premiere</display-name>
-  </channel>
-  <programme channel="Sky.Action.uk" start="20261206010000 +0000" stop="20261206032500 +0000">
-    <title lang="en">Transformers</title>
-    <desc lang="en">Robotic carnage as the heroic Autobots take on the evil Decepticons. Will mankind survive? Adrenaline-charged action from director Michael Bay.</desc>
-    <date>2007</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2f9fd2b6-cfe1-4326-96d9-f1145205d496/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206032500 +0000" stop="20261206041500 +0000">
-    <title lang="en">Sky Cinema Preview</title>
-    <desc lang="en">Previews of the great films now playing on Sky Cinema, plus other highlights showing on Sky.</desc>
-    <category lang="en">Movie</category>
-    <icon src="https://images.metadata.sky.com/pd-image/85a2a692-1bde-42e2-bee5-9212cc8a01a0/16-9" />
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206041500 +0000" stop="20261206070000 +0000">
-    <title lang="en">Transformers: Revenge Of The Fallen</title>
-    <desc lang="en">Shia LaBeouf and Megan Fox team up with Optimus Prime again to save the Earth. Violence/flashing images.</desc>
-    <date>2009</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/476914b8-f9e0-42f8-aab6-d195c1bfffe8/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206070000 +0000" stop="20261206100000 +0000">
-    <title lang="en">Transformers: Age Of. Extinction</title>
-    <desc lang="en">Single dad Mark Wahlberg gets caught up with the Autobots as they battle a government plot. Language/violence/flashing images.</desc>
-    <date>2014</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6be269c0-3a46-47bd-800a-e1d06983a880/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206100000 +0000" stop="20261206124500 +0000">
-    <title lang="en">Transformers: The Last Knight</title>
-    <desc lang="en">Mark Wahlberg stars as an inventor tasked with saving humanity from impending doom. Blockbuster sci-fi action from Michael Bay.</desc>
-    <date>2017</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/50c127de-dccf-4a26-a605-1e2b819d8cde/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206124500 +0000" stop="20261206145000 +0000">
-    <title lang="en">Bumblebee</title>
-    <desc lang="en">Transformers prequel starring Hailee Steinfeld as a teenager who discovers and revives the battle-scarred Bumblebee in a junkyard. With John Cena and Justin Theroux.</desc>
-    <date>2018</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/891db360-e83d-4c64-98cf-3387a3b4870c/16-9" />
-    <rating system="UK">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206145000 +0000" stop="20261206172500 +0000">
-    <title lang="en">Transformers</title>
-    <desc lang="en">Robotic carnage as the heroic Autobots take on the evil Decepticons. Will mankind survive? Adrenaline-charged action from director Michael Bay.</desc>
-    <date>2007</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2f9fd2b6-cfe1-4326-96d9-f1145205d496/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206172500 +0000" stop="20261206200000 +0000">
-    <title lang="en">Transformers: Revenge Of The Fallen</title>
-    <desc lang="en">Shia LaBeouf and Megan Fox team up with Optimus Prime again to save the Earth. Violence/flashing images.</desc>
-    <date>2009</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/476914b8-f9e0-42f8-aab6-d195c1bfffe8/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206200000 +0000" stop="20261206223500 +0000">
-    <title lang="en">Transformers: Dark Of The Moon</title>
-    <desc lang="en">Can Shia LaBeouf save the world once more? Third instalment of the hit franchise. Strong language/violence/flashing images.</desc>
-    <date>2011</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/687dc2c4-e5b4-4f7c-a08e-130ec577e489/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Action.uk" start="20261206223500 +0000" stop="20261207012500 +0000">
-    <title lang="en">Transformers: Age Of. Extinction</title>
-    <desc lang="en">Single dad Mark Wahlberg gets caught up with the Autobots as they battle a government plot. Language/violence/flashing images.</desc>
-    <date>2014</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6be269c0-3a46-47bd-800a-e1d06983a880/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
   <programme channel="Sky.Action.uk" start="20261207012500 +0000" stop="20261207040500 +0000">
     <title lang="en">Transformers: The Last Knight</title>
     <desc lang="en">Mark Wahlberg stars as an inventor tasked with saving humanity from impending doom. Blockbuster sci-fi action from Michael Bay.</desc>
@@ -520,153 +415,136 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206014000 +0000" stop="20261206033500 +0000">
-    <title lang="en">Forbidden Fruits</title>
-    <desc lang="en">Apple leads a secret witch cult with coworkers Cherry and Fig. When a new hire questions their sisterhood, they confront inner darkness.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/bd578704-ef6e-4336-baeb-1e32119ebbbe/16-9" />
-    <rating system="UK">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206033500 +0000" stop="20261206051500 +0000">
-    <title lang="en">My Christmas Cowboy</title>
-    <desc lang="en">A small-town news producer reconnects with her former college crush, a Hollywood host, when he returns home for the holidays.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Romance</category>
-    <icon src="https://images.metadata.sky.com/pd-image/14908412-a2ae-4233-8e96-e110f7b3ea47/16-9" />
-    <rating system="UK">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206051500 +0000" stop="20261206060000 +0000">
-    <title lang="en">Sky Cinema Preview</title>
-    <desc lang="en">Previews of the great films now playing on Sky Cinema, plus other highlights showing on Sky.</desc>
-    <category lang="en">Movie</category>
-    <icon src="https://images.metadata.sky.com/pd-image/85a2a692-1bde-42e2-bee5-9212cc8a01a0/16-9" />
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206060000 +0000" stop="20261206073500 +0000">
-    <title lang="en">The Pout-Pout Fish</title>
-    <desc lang="en">A pouty fish and an energetic sea dragon embark on an underwater quest to find a legendary fish who can save their homes.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Family</category>
-    <icon src="https://images.metadata.sky.com/pd-image/f50c0b7e-35c1-4e36-a51f-d9223e69f91b/16-9" />
-    <rating system="UK">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206073500 +0000" stop="20261206091500 +0000">
-    <title lang="en">Mistletoe and Mimosas</title>
-    <desc lang="en">Claire returns home to save her uncle's struggling Christmas bar, but a festive rivalry with a rival club owner soon sparks an unexpected romance.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Romance</category>
-    <icon src="https://images.metadata.sky.com/pd-image/8c7b281e-4a56-4b47-a99c-9ad15a2b11fd/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206091500 +0000" stop="20261206111500 +0000">
-    <title lang="en">Savage House</title>
-    <desc lang="en">In 18th-century England, Sir Chauncey and Lady Savage pursue a better life amid plague, uprising, decadence and bloodshed.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <icon src="https://images.metadata.sky.com/pd-image/79060d1b-b42d-4a3e-bf57-22902112a764/16-9" />
-    <rating system="UK">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206111500 +0000" stop="20261206130500 +0000">
-    <title lang="en">California Schemin'</title>
-    <desc lang="en">James McAvoy makes his directorial debut with the story of two lads from Dundee who conned the music industry by pretending to be a rap duo.</desc>
-    <date>2025</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/7b6395b2-87fc-46a9-b76c-1b179b144c38/16-9" />
-    <rating system="UK">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206130500 +0000" stop="20261206145500 +0000">
-    <title lang="en">You, Me &amp; Tuscany</title>
-    <desc lang="en">After crashing at an Italian villa and posing as the owner's fiancée, a woman finds an unexpected romance.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2a6f846a-f7f3-4ae3-bd6b-ac2009ac1b63/16-9" />
-    <rating system="UK">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206145500 +0000" stop="20261206163000 +0000">
-    <title lang="en">Holiday Ever After: A Disney...</title>
-    <desc lang="en">A woman's dream Disney World Christmas is disrupted when her awful blind date turns out to be staying next door, sparking unexpected romance.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Romance</category>
-    <icon src="https://images.metadata.sky.com/pd-image/bbbe440b-9453-4694-b748-986cd091859a/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206163000 +0000" stop="20261206181500 +0000">
-    <title lang="en">The Super Mario Galaxy Movie</title>
-    <desc lang="en">In The Super Mario Galaxy Movie, Mario and crew blast off on an epic journey and encounter new worlds, iconic characters and unexpected threats.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Animation</category>
-    <icon src="https://images.metadata.sky.com/pd-image/71cac68a-9959-4d2e-8706-ab188be31ae6/16-9" />
-    <rating system="UK">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206181500 +0000" stop="20261206200000 +0000">
-    <title lang="en">The End Of Oak Street</title>
-    <desc lang="en">After Oak Street is ripped from suburbia and transported someplace unknown, the Platts discover survival depends on togetherness.</desc>
-    <date>2026</date>
+  <programme channel="Sky.Action.uk" start="20261210010000 +0000" stop="20261210030000 +0000">
+    <title lang="en">The Fast And The Furious</title>
+    <desc lang="en">Tyre-squealing action as a cop goes undercover to infiltrate Vin Diesel's street racing gang. With Michelle Rodriguez and Paul Walker.</desc>
+    <date>2001</date>
     <category lang="en">Movie</category>
     <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/deaf9305-6106-4c08-95af-458c876d4817/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/a6f4d9c9-f439-4f13-93ac-a382168f35da/16-9" />
     <rating system="UK">
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206200000 +0000" stop="20261206220000 +0000">
-    <title lang="en">You, Me &amp; Tuscany</title>
-    <desc lang="en">After crashing at an Italian villa and posing as the owner's fiancée, a woman finds an unexpected romance.</desc>
-    <date>2026</date>
+  <programme channel="Sky.Action.uk" start="20261210030000 +0000" stop="20261210050000 +0000">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Paul Walker and rapper Tyrese hit the action accelerator for illegal car races and drug busts in Miami.</desc>
+    <date>2003</date>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2a6f846a-f7f3-4ae3-bd6b-ac2009ac1b63/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/478482e4-6fab-40ce-8331-eee1536bf0ff/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210050000 +0000" stop="20261210065000 +0000">
+    <title lang="en">The Fast And The Furious: Tokyo Drift</title>
+    <desc lang="en">An American high-school student is sent to Tokyo and gets caught up in the city's underground car-racing scene.</desc>
+    <date>2006</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/07181397-1dbd-481a-90cb-f9a61792f83c/16-9" />
     <rating system="UK">
       <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206220000 +0000" stop="20261206234000 +0000">
-    <title lang="en">Ice Cream Man</title>
-    <desc lang="en">An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.</desc>
-    <date>2026</date>
+  <programme channel="Sky.Action.uk" start="20261210065000 +0000" stop="20261210084000 +0000">
+    <title lang="en">Fast &amp; Furious</title>
+    <desc lang="en">Vin Diesel is back behind the wheel with FBI man Paul Walker to battle a drug gang. High octane action.</desc>
+    <date>2009</date>
     <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fc928262-6597-4d8c-bfc3-0025606d2946/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2a994247-d687-4073-b983-a176e1c929b8/16-9" />
     <rating system="UK">
-      <value>18</value>
+      <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.Premiere.uk" start="20261206234000 +0000" stop="20261207014000 +0000">
-    <title lang="en">Evil Dead Burn</title>
-    <desc lang="en">After losing her husband, a grieving widow seeks comfort with her in-laws. But when they begin transforming into deadites, she must fight to survive.</desc>
-    <date>2026</date>
+  <programme channel="Sky.Action.uk" start="20261210084000 +0000" stop="20261210105000 +0000">
+    <title lang="en">Fast Five</title>
+    <desc lang="en">When a heist goes wrong, car thieves Vin Diesel and Paul Walker are hunted by relentless federal agent Dwayne Johnson.</desc>
+    <date>2011</date>
     <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/653119e5-45c3-44b3-b4b2-19f18e753525/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b8a4ccfb-6c86-4901-bf73-87e05c43665c/16-9" />
     <rating system="UK">
-      <value>18</value>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210105000 +0000" stop="20261210130000 +0000">
+    <title lang="en">Fast &amp; Furious 6</title>
+    <desc lang="en">Agent Dwayne Johnson recruits a team of car crooks to take down a mercenary gang. Starring Vin Diesel. Strong language/violence/flashing images.</desc>
+    <date>2013</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e142d7fc-4f28-42b4-972d-36481465f33c/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210130000 +0000" stop="20261210152000 +0000">
+    <title lang="en">Fast &amp; Furious 7</title>
+    <desc lang="en">Vin Diesel, Dwayne Johnson and the rest of the street-racing crew are targeted by a vengeful Jason Statham.</desc>
+    <date>2015</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e7e98a0f-e9ae-4fe5-9cab-471b6065a0f8/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210152000 +0000" stop="20261210174000 +0000">
+    <title lang="en">Fast &amp; Furious 8</title>
+    <desc lang="en">The crew must ride to the rescue when Vin Diesel's Dominic Toretto is blackmailed by a hi-tech terrorist. Full-throttle action with Dwayne Johnson.</desc>
+    <date>2017</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dddee299-a4a8-4690-bae4-fac9ffec4fbf/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210174000 +0000" stop="20261210200000 +0000">
+    <title lang="en">Fast &amp; Furious Presents: Hobbs &amp; Shaw</title>
+    <desc lang="en">Spin-off from the iconic franchise. Luke Hobbs (Dwayne Johnson) and Deckard Shaw (Jason Statham) team up to stop a huge terror threat.</desc>
+    <date>2019</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7cd0fcec-0f5a-4a8a-963d-4bd862f758f5/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210200000 +0000" stop="20261210220000 +0000">
+    <title lang="en">The Fast And The Furious</title>
+    <desc lang="en">Tyre-squealing action as a cop goes undercover to infiltrate Vin Diesel's street racing gang. With Michelle Rodriguez and Paul Walker.</desc>
+    <date>2001</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a6f4d9c9-f439-4f13-93ac-a382168f35da/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210220000 +0000" stop="20261210235000 +0000">
+    <title lang="en">2 Fast 2 Furious</title>
+    <desc lang="en">Paul Walker and rapper Tyrese hit the action accelerator for illegal car races and drug busts in Miami.</desc>
+    <date>2003</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/478482e4-6fab-40ce-8331-eee1536bf0ff/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Action.uk" start="20261210235000 +0000" stop="20261211014000 +0000">
+    <title lang="en">The Fast And The Furious: Tokyo Drift</title>
+    <desc lang="en">An American high-school student is sent to Tokyo and gets caught up in the city's underground car-racing scene.</desc>
+    <date>2006</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/07181397-1dbd-481a-90cb-f9a61792f83c/16-9" />
+    <rating system="UK">
+      <value>12</value>
     </rating>
   </programme>
   <programme channel="Sky.Premiere.uk" start="20261207014000 +0000" stop="20261207032000 +0000">
@@ -1121,145 +999,134 @@
       <value>18</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206002000 +0000" stop="20261206020500 +0000">
-    <title lang="en">Ice Cream Man</title>
-    <desc lang="en">An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.</desc>
+  <programme channel="Sky.Premiere.uk" start="20261210013000 +0000" stop="20261210031500 +0000">
+    <title lang="en">Passenger</title>
+    <desc lang="en">After witnessing a horrific crash, a young couple are haunted by a demonic presence that won't stop until it claims them.</desc>
     <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fc928262-6597-4d8c-bfc3-0025606d2946/16-9" />
-    <rating system="UK">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206020500 +0000" stop="20261206035500 +0000">
-    <title lang="en">Army Of Darkness</title>
-    <desc lang="en">The third instalment of Sam Raimi's classic Evil Dead series sees Ash sent back to medieval times to battle more undead hordes. Horror-comedy with Bruce Campbell.</desc>
-    <date>1993</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/48c1cf4c-bec3-36d0-965d-1ba90f88a8da/16-9" />
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/852abff7-1843-4419-9991-8ca2c928086d/16-9" />
     <rating system="UK">
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206035500 +0000" stop="20261206055500 +0000">
-    <title lang="en">Green Lantern</title>
-    <desc lang="en">Hot shot pilot Ryan Reynolds is given superpowers after joining intergalactic peace-keeping force, the Green Lantern Corps. Comic book adventure. Violence/flashing images.</desc>
-    <date>2011</date>
+  <programme channel="Sky.Premiere.uk" start="20261210031500 +0000" stop="20261210052000 +0000">
+    <title lang="en">Savage House</title>
+    <desc lang="en">In 18th-century England, Sir Chauncey and Lady Savage pursue a better life amid plague, uprising, decadence and bloodshed.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/2114707f-5184-48b3-af17-821cb493d8d6/16-9" />
-    <rating system="UK">
-      <value>MP</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206055500 +0000" stop="20261206080000 +0000">
-    <title lang="en">Assassin's Creed</title>
-    <desc lang="en">Michael Fassbender stars as a prisoner saved from death row by a shadowy organisation. But for what purpose? Stylish action based on the hit video game series.</desc>
-    <date>2016</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://images.metadata.sky.com/pd-image/e982a6dd-f31a-4922-81bc-35d3518cf070/16-9" />
-    <rating system="UK">
-      <value>MP</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206080000 +0000" stop="20261206095000 +0000">
-    <title lang="en">Insidious: The Last Key</title>
-    <desc lang="en">A brilliant parapsychologist investigates disturbing events in the house she grew up in. Fourth instalment in the hit supernatural horror series.</desc>
-    <date>2018</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/5b29f386-6c7c-4c95-ad47-e1aa453f6e7a/16-9" />
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/79060d1b-b42d-4a3e-bf57-22902112a764/16-9" />
     <rating system="UK">
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206095000 +0000" stop="20261206114000 +0000">
-    <title lang="en">Star Trek III: The Search For Spock</title>
-    <desc lang="en">The crew of the Starship Enterprise steal their old ship and set out to free the trapped soul of Spock. Sci-fi sequel with William Shatner. Flashing images.</desc>
-    <date>1984</date>
+  <programme channel="Sky.Premiere.uk" start="20261210052000 +0000" stop="20261210070000 +0000">
+    <title lang="en">Mistletoe and Mimosas</title>
+    <desc lang="en">Claire returns home to save her uncle's struggling Christmas bar, but a festive rivalry with a rival club owner soon sparks an unexpected romance.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://images.metadata.sky.com/pd-image/b977cf6b-445c-4ba9-aa2b-9d99758ea70f/16-9" />
+    <category lang="en">Romance</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8c7b281e-4a56-4b47-a99c-9ad15a2b11fd/16-9" />
+    <rating system="UK">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Premiere.uk" start="20261210070000 +0000" stop="20261210084000 +0000">
+    <title lang="en">The Super Mario Galaxy Movie</title>
+    <desc lang="en">In The Super Mario Galaxy Movie, Mario and crew blast off on an epic journey and encounter new worlds, iconic characters and unexpected threats.</desc>
+    <date>2026</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Animation</category>
+    <icon src="https://images.metadata.sky.com/pd-image/71cac68a-9959-4d2e-8706-ab188be31ae6/16-9" />
     <rating system="UK">
       <value>PG</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206114000 +0000" stop="20261206135000 +0000">
-    <title lang="en">Oblivion</title>
-    <desc lang="en">One of the last people on an evacuated Earth finds himself battling to save mankind. Strong language/violence/flashing images.</desc>
-    <date>2013</date>
+  <programme channel="Sky.Premiere.uk" start="20261210084000 +0000" stop="20261210103000 +0000">
+    <title lang="en">You, Me &amp; Tuscany</title>
+    <desc lang="en">After crashing at an Italian villa and posing as the owner's fiancée, a woman finds an unexpected romance.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://images.metadata.sky.com/pd-image/cd64880d-fceb-42b1-9d4e-6979d4ada0f5/16-9" />
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2a6f846a-f7f3-4ae3-bd6b-ac2009ac1b63/16-9" />
     <rating system="UK">
       <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206135000 +0000" stop="20261206154000 +0000">
-    <title lang="en">The Lost Boys</title>
-    <desc lang="en">In a town troubled by bloodsuckers, Corey Haim's brother starts behaving like a vamp, so he sets out to take down Kiefer Sutherland. Flashing images.</desc>
-    <date>1987</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6de22184-ed04-4bc6-928d-6c7774feec22/16-9" />
-    <rating system="UK">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206154000 +0000" stop="20261206180500 +0000">
-    <title lang="en">Mickey 17</title>
-    <desc lang="en">From director Bong Joon-ho, this sci-fi comedy sees Robert Pattinson sent to colonise an alien planet, regenerating every time he dies.</desc>
+  <programme channel="Sky.Premiere.uk" start="20261210103000 +0000" stop="20261210124000 +0000">
+    <title lang="en">I Swear</title>
+    <desc lang="en">Diagnosed with Tourette's syndrome at a young age, John Davidson struggled with a condition few people had witnessed.</desc>
     <date>2025</date>
     <category lang="en">Movie</category>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://images.metadata.sky.com/pd-image/b9ee8bea-9e8c-4cb7-9a0c-5d0b128f15dc/16-9" />
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/53964c7e-433d-4b51-9e26-dabd834c939a/16-9" />
     <rating system="UK">
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206180500 +0000" stop="20261206200000 +0000">
-    <title lang="en">District 9</title>
-    <desc lang="en">A government official gets a shock when he evicts an alien race from their Johannesburg town. Sci-fi action. Strong language, violence and sexual scenes.</desc>
-    <date>2009</date>
+  <programme channel="Sky.Premiere.uk" start="20261210124000 +0000" stop="20261210141500 +0000">
+    <title lang="en">Holiday Ever After: A Disney...</title>
+    <desc lang="en">A woman's dream Disney World Christmas is disrupted when her awful blind date turns out to be staying next door, sparking unexpected romance.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://images.metadata.sky.com/pd-image/15be54d1-201b-4bed-876f-0d1dcba15eaa/16-9" />
+    <category lang="en">Romance</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bbbe440b-9453-4694-b748-986cd091859a/16-9" />
+    <rating system="UK">
+      <value>U</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Premiere.uk" start="20261210141500 +0000" stop="20261210161500 +0000">
+    <title lang="en">California Schemin'</title>
+    <desc lang="en">James McAvoy makes his directorial debut with the story of two lads from Dundee who conned the music industry by pretending to be a rap duo.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7b6395b2-87fc-46a9-b76c-1b179b144c38/16-9" />
     <rating system="UK">
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206200000 +0000" stop="20261206220000 +0000">
-    <title lang="en">Arrival</title>
-    <desc lang="en">When mysterious spacecrafts appear around the world, a linguist works with the military to communicate with the extraterrestrial passengers. Sci-fi drama.</desc>
-    <date>2016</date>
+  <programme channel="Sky.Premiere.uk" start="20261210161500 +0000" stop="20261210181500 +0000">
+    <title lang="en">You, Me &amp; Tuscany</title>
+    <desc lang="en">After crashing at an Italian villa and posing as the owner's fiancée, a woman finds an unexpected romance.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Sci-Fi</category>
-    <icon src="https://images.metadata.sky.com/pd-image/e4ce202e-0462-442d-a60a-72acf0a4812a/16-9" />
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2a6f846a-f7f3-4ae3-bd6b-ac2009ac1b63/16-9" />
     <rating system="UK">
       <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206220000 +0000" stop="20261206233500 +0000">
-    <title lang="en">The Evil Dead</title>
-    <desc lang="en">Sam Raimi horror starring Bruce Campbell. Five friends travel to a cabin in the woods, where they unknowingly release the undead.</desc>
-    <date>1983</date>
+  <programme channel="Sky.Premiere.uk" start="20261210181500 +0000" stop="20261210200000 +0000">
+    <title lang="en">The End Of Oak Street</title>
+    <desc lang="en">After Oak Street is ripped from suburbia and transported someplace unknown, the Platts discover survival depends on togetherness.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/b58b2c39-c384-4e3d-ae3d-76fc93b36bb0/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/deaf9305-6106-4c08-95af-458c876d4817/16-9" />
     <rating system="UK">
-      <value>18</value>
+      <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.ScFi/HorHD.uk" start="20261206233500 +0000" stop="20261207012000 +0000">
-    <title lang="en">Ice Cream Man</title>
-    <desc lang="en">An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.</desc>
+  <programme channel="Sky.Premiere.uk" start="20261210200000 +0000" stop="20261210220500 +0000">
+    <title lang="en">I Swear</title>
+    <desc lang="en">Diagnosed with Tourette's syndrome at a young age, John Davidson struggled with a condition few people had witnessed.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/53964c7e-433d-4b51-9e26-dabd834c939a/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Premiere.uk" start="20261210220500 +0000" stop="20261211000000 +0000">
+    <title lang="en">Evil Dead Burn</title>
+    <desc lang="en">After losing her husband, a grieving widow seeks comfort with her in-laws. But when they begin transforming into deadites, she must fight to survive.</desc>
     <date>2026</date>
     <category lang="en">Movie</category>
     <category lang="en">Horror</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fc928262-6597-4d8c-bfc3-0025606d2946/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/653119e5-45c3-44b3-b4b2-19f18e753525/16-9" />
     <rating system="UK">
       <value>18</value>
     </rating>
@@ -1681,158 +1548,136 @@
       <value>18</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206000500 +0000" stop="20261206015000 +0000">
-    <title lang="en">Jack Frost</title>
-    <desc lang="en">After musician Jack (Michael Keaton) dies, he regrets not having spent more time with his son, and returns to Earth as a talking snowman. Family. Mild language.</desc>
-    <date>1998</date>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210015000 +0000" stop="20261210033500 +0000">
+    <title lang="en">Ice Cream Man</title>
+    <desc lang="en">An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.</desc>
+    <date>2026</date>
     <category lang="en">Movie</category>
-    <category lang="en">Family</category>
-    <icon src="https://images.metadata.sky.com/pd-image/9eb0fbc0-3e6a-49d1-a725-9b2a4450640f/16-9" />
-    <rating system="UK">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206015000 +0000" stop="20261206034000 +0000">
-    <title lang="en">Silent Night</title>
-    <desc lang="en">A tormented father makes vengeance his life's mission after his son is caught in a gang's crossfire and dies on Christmas Eve. Sky Original from the producer of John Wick.</desc>
-    <date>2023</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/47b8f724-ec62-3b09-b2c5-36e44d41cd99/16-9" />
+    <category lang="en">Horror</category>
+    <icon src="https://images.metadata.sky.com/pd-image/fc928262-6597-4d8c-bfc3-0025606d2946/16-9" />
     <rating system="UK">
       <value>18</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206034000 +0000" stop="20261206053000 +0000">
-    <title lang="en">Uncle Buck</title>
-    <desc lang="en">A desperate couple reluctantly choose unreliable Uncle John Candy to look after their children. Madcap John Hughes comedy, with Macaulay Culkin.</desc>
-    <date>1989</date>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210033500 +0000" stop="20261210053500 +0000">
+    <title lang="en">Green Lantern</title>
+    <desc lang="en">Hot shot pilot Ryan Reynolds is given superpowers after joining intergalactic peace-keeping force, the Green Lantern Corps. Comic book adventure. Violence/flashing images.</desc>
+    <date>2011</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/2114707f-5184-48b3-af17-821cb493d8d6/16-9" />
+    <rating system="UK">
+      <value>MP</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210053500 +0000" stop="20261210072500 +0000">
+    <title lang="en">Star Trek: Insurrection</title>
+    <desc lang="en">The crew of the Enterprise oppose the Federation's plans to depopulate a planet which seems to grant its inhabitants eternal life. Violence/flashing images.</desc>
+    <date>1998</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b4202996-6153-4794-b5ff-4c6e711760bf/16-9" />
+    <rating system="UK">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210072500 +0000" stop="20261210090000 +0000">
+    <title lang="en">Critters</title>
+    <desc lang="en">A group of small but vicious alien creatures called Crites escape from an alien prison transport vessel and lands near a small farm town on Earth.</desc>
+    <date>1986</date>
     <category lang="en">Movie</category>
     <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/a7850a91-031d-47f1-931a-7f36fd9a41ee/16-9" />
+    <icon src="https://images.metadata.sky.com/pd-image/8d0e50d8-4a6d-4c86-bd3f-092363de081a/16-9" />
     <rating system="UK">
       <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206053000 +0000" stop="20261206071500 +0000">
-    <title lang="en">Arthur Christmas</title>
-    <desc lang="en">Santa's clumsy son Arthur must save the day when his dad's present delivery system misses someone out. Festive animation with the voices of James McAvoy and Bill Nighy.</desc>
-    <date>2011</date>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210090000 +0000" stop="20261210104500 +0000">
+    <title lang="en">Mad Max 2: The Road Warrior</title>
+    <desc lang="en">Mel Gibson crosses a wasteland to fight for a small community against raiders. Action. Violence/sex/flashing images.</desc>
+    <date>1981</date>
     <category lang="en">Movie</category>
-    <category lang="en">Animation</category>
-    <icon src="https://images.metadata.sky.com/pd-image/07fa32cf-7014-4927-9f51-0f7302e0a72b/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206071500 +0000" stop="20261206090500 +0000">
-    <title lang="en">Nativity!</title>
-    <desc lang="en">An uptight teacher's lie about Hollywood watching his class's nativity play spreads through his struggling school, boosting everyone's self-esteem. Festive heart warmer.</desc>
-    <date>2009</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/a9ba8e60-d4aa-4b59-b1fb-74dbb690646d/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206090500 +0000" stop="20261206110000 +0000">
-    <title lang="en">Nativity 2: Danger In The Manger!</title>
-    <desc lang="en">A manic road trip ensues when new teacher David Tennant reluctantly takes his class to enter a Song for Christmas competition. Fun festive sequel with Marc Wootton.</desc>
-    <date>2012</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Family</category>
-    <icon src="https://images.metadata.sky.com/pd-image/c656d133-d1c1-401d-8c2c-f7f7fe62e750/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206110000 +0000" stop="20261206125500 +0000">
-    <title lang="en">Nativity 3: Dude Where's My Donkey</title>
-    <desc lang="en">The pupils of St Bernadette's must save the day when teacher Martin Clunes gets kicked by a nativity donkey and loses his memory. Family sequel.</desc>
-    <date>2014</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Family</category>
-    <icon src="https://images.metadata.sky.com/pd-image/c344de9e-7bf9-4265-a7bb-4f97b9124b66/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206125500 +0000" stop="20261206151500 +0000">
-    <title lang="en">Love Actually</title>
-    <desc lang="en">Richard Curtis's romantic comedy following the intertwining lives of a group of loved-up Londoners. Hugh Grant, Colin Firth and Liam Neeson star.</desc>
-    <date>2003</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6a730ae6-717e-47b8-a1c4-62738c11478e/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/fd00508b-2f9e-46f5-9995-80e2ef03eb5e/16-9" />
     <rating system="UK">
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206151500 +0000" stop="20261206165500 +0000">
-    <title lang="en">Elf</title>
-    <desc lang="en">Santa's oversized helper Will Ferrell goes to New York to find his real dad, only to discover he's a mean old grouch. Hit comedy with Zooey Deschanel.</desc>
-    <date>2003</date>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210104500 +0000" stop="20261210124000 +0000">
+    <title lang="en">Mad Max: Beyond Thunderdome</title>
+    <desc lang="en">Mad Max is forced to fight in the gladiatorial arena of Bartertown, under the rule of queen Tina Turner. Violence/flashing images.</desc>
+    <date>1985</date>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/8d33f462-b5d8-403c-b577-ea190422a29a/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b792abd4-29ad-4f6a-8989-0ccc4df0cf1d/16-9" />
     <rating system="UK">
-      <value>PG</value>
+      <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206165500 +0000" stop="20261206182500 +0000">
-    <title lang="en">The Grinch</title>
-    <desc lang="en">The grumpy old Grinch hatches a dastardly scheme to ruin Christmas in Whoville. Animated Dr Seuss adaptation with the voices of Benedict Cumberbatch and Pharrell Williams.</desc>
-    <date>2018</date>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210124000 +0000" stop="20261210142000 +0000">
+    <title lang="en">Zombieland</title>
+    <desc lang="en">With America in the grip of a zombie apocalypse, Woody Harrelson and Jesse Eisenberg team up to survive. With Emma Stone. Violence/strong language.</desc>
+    <date>2009</date>
     <category lang="en">Movie</category>
-    <category lang="en">Animation</category>
-    <icon src="https://images.metadata.sky.com/pd-image/5e849cb3-c88a-46e9-8236-d1b867e201fb/16-9" />
+    <category lang="en">Horror</category>
+    <icon src="https://images.metadata.sky.com/pd-image/ed7675a7-a9b0-4175-a7d8-7eae489c7dd0/16-9" />
     <rating system="UK">
-      <value>U</value>
+      <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206182500 +0000" stop="20261206200000 +0000">
-    <title lang="en">Holiday Ever After: A Disney...</title>
-    <desc lang="en">A woman's dream Disney World Christmas is disrupted when her awful blind date turns out to be staying next door, sparking unexpected romance.</desc>
-    <date>2026</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Romance</category>
-    <icon src="https://images.metadata.sky.com/pd-image/bbbe440b-9453-4694-b748-986cd091859a/16-9" />
-    <rating system="UK">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206200000 +0000" stop="20261206220000 +0000">
-    <title lang="en">Dr. Seuss' How The Grinch Stole...</title>
-    <desc lang="en">Jim Carrey is the grouchy green meany who hates Christmas and plots to steal it from the people of Whoville. Heartwarming adaptation of Dr Seuss's evergreen tale.</desc>
-    <date>2000</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Family</category>
-    <icon src="https://images.metadata.sky.com/pd-image/0b20a9d3-7000-36e0-8025-be4a6c93ff16/16-9" />
-    <rating system="UK">
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206220000 +0000" stop="20261206235000 +0000">
-    <title lang="en">Last Christmas</title>
-    <desc lang="en">Down-on-her-luck Kate accepts a job as a department store elf. When she meets Tom, her life dramatically changes direction. Emilia Clarke stars.</desc>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210142000 +0000" stop="20261210160500 +0000">
+    <title lang="en">Zombieland: Double Tap</title>
+    <desc lang="en">Hit zombie comedy sequel. The group move into the American heartland, and have to face up to new, evolved zombies. With Woody Harrelson.</desc>
     <date>2019</date>
     <category lang="en">Movie</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://images.metadata.sky.com/pd-image/22bf797c-9897-4e67-ab1d-877b1ec2cbac/16-9" />
+    <category lang="en">Action</category>
+    <icon src="https://images.metadata.sky.com/pd-image/83a43629-2b8e-4adb-8c72-0ce52cd200be/16-9" />
     <rating system="UK">
-      <value>12</value>
+      <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Select.uk" start="20261206235000 +0000" stop="20261207013000 +0000">
-    <title lang="en">Just Friends</title>
-    <desc lang="en">Successful businessman Ryan Reynolds returns to his hometown to win the heart of his high-school sweetheart, who rejected him 10 years earlier. Romcom with Amy Smart and Anna Faris.</desc>
-    <date>2005</date>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210160500 +0000" stop="20261210175500 +0000">
+    <title lang="en">Star Trek: Insurrection</title>
+    <desc lang="en">The crew of the Enterprise oppose the Federation's plans to depopulate a planet which seems to grant its inhabitants eternal life. Violence/flashing images.</desc>
+    <date>1998</date>
     <category lang="en">Movie</category>
-    <category lang="en">Drama</category>
-    <icon src="https://images.metadata.sky.com/pd-image/92b8fdfb-a6b8-4f0b-9156-2bb028eec021/16-9" />
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b4202996-6153-4794-b5ff-4c6e711760bf/16-9" />
     <rating system="UK">
-      <value>12</value>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210175500 +0000" stop="20261210200000 +0000">
+    <title lang="en">Bugonia</title>
+    <desc lang="en">Two young men kidnap the high-powered CEO, convinced that she is an alien intent on destroying planet Earth. Starring Emma Stone.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/7db1a2f9-5b85-4d96-8261-7f3511d4b549/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210200000 +0000" stop="20261210222000 +0000">
+    <title lang="en">Terminator 2: Judgement Day</title>
+    <desc lang="en">Classic sci-fi action sequel starring Arnold Schwarzenegger as a cyborg sent back in time to protect humanity's hope for the future. James Cameron directs.</desc>
+    <date>1991</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Sci-Fi</category>
+    <icon src="https://images.metadata.sky.com/pd-image/9fd19413-a097-37e5-82be-2c5409e1414c/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.ScFi/HorHD.uk" start="20261210222000 +0000" stop="20261211002000 +0000">
+    <title lang="en">Black Phone 2</title>
+    <desc lang="en">Finn killed his abductor, becoming the sole survivor of The Grabber. But true evil transcends death and the phone is ringing again.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Horror</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0dfbe650-c09c-404e-9d03-cfaa7518771c/16-9" />
+    <rating system="UK">
+      <value>18</value>
     </rating>
   </programme>
   <programme channel="Sky.Cinema.Select.uk" start="20261207013000 +0000" stop="20261207032000 +0000">
@@ -2264,51 +2109,7 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206004000 +0000" stop="20261206022000 +0000">
-    <title lang="en">Blitz</title>
-    <desc lang="en">Jason Statham and Paddy Considine star as cops on the hunt for a serial killer targeting police officers. Based on the best-selling novel.</desc>
-    <date>2011</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/cee10953-8275-4f07-b0ea-222114ce69dd/16-9" />
-    <rating system="UK">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206022000 +0000" stop="20261206042500 +0000">
-    <title lang="en">The Untouchables</title>
-    <desc lang="en">The late Sean Connery stars alongside Kevin Costner as they set out to bring down Al Capone.</desc>
-    <date>1987</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/3c78c942-6104-48a4-a0b8-d1c9c8ff6292/16-9" />
-    <rating system="UK">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206042500 +0000" stop="20261206061500 +0000">
-    <title lang="en">Along Came A Spider</title>
-    <desc lang="en">Still recovering from his partner's death, forensic psychologist Morgan Freeman reluctantly returns to the job to hunt a killer. Strong language/violence/flashing images.</desc>
-    <date>2001</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/b8fb4db3-fffd-40a3-8764-a8ee74c96b86/16-9" />
-    <rating system="UK">
-      <value>MP</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206061500 +0000" stop="20261206075500 +0000">
-    <title lang="en">In Cold Light</title>
-    <desc lang="en">Ava attempts to go straight after prison, but when she witnesses the murder of her twin, she's forced to run for her life.(96mins).</desc>
-    <date>2025</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Action</category>
-    <icon src="https://images.metadata.sky.com/pd-image/ccc56cf4-d566-4d43-b41e-111e7c138316/16-9" />
-    <rating system="UK">
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206075500 +0000" stop="20261206094500 +0000">
+  <programme channel="Sky.Cinema.Select.uk" start="20261210011000 +0000" stop="20261210030500 +0000">
     <title lang="en">Reindeer Games</title>
     <desc lang="en">After assuming his dead cell-mate's identity, an ex-convict finds himself a reluctant participant in a heist. Ben Affleck, Charlize Theron and Ashton Kutcher star.</desc>
     <date>2000</date>
@@ -2319,81 +2120,136 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206094500 +0000" stop="20261206112500 +0000">
-    <title lang="en">Black Bag</title>
-    <desc lang="en">When his beloved wife, Kathryn, is suspected of betraying the nation, intelligence agent George Woodhouse faces the ultimate test - loyalty to his marriage or his country.</desc>
-    <date>2025</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210030500 +0000" stop="20261210045500 +0000">
+    <title lang="en">Christmas Eve in Miller's Point</title>
+    <desc lang="en">On Christmas Eve, a chaotic family gathers for their last holiday together in their ancestral home. Comedy drama with an ensemble cast, including Michael Cera.</desc>
+    <date>2024</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/d3fd3fa9-f25f-4782-9f93-49c4be71db69/16-9" />
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/659485a6-090a-36c1-a417-fbb19f5e72ae/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>12</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206112500 +0000" stop="20261206135000 +0000">
-    <title lang="en">Detroit</title>
-    <desc lang="en">Trigger-happy cops descend on the Algiers Motel as riots sweep through 1967 Detroit. Unflinching drama from Kathryn Bigelow.</desc>
-    <date>2017</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210045500 +0000" stop="20261210071000 +0000">
+    <title lang="en">White Christmas</title>
+    <desc lang="en">A successful song-and-dance team become involved with a show-stopping sister act. Classic musical with Bing Crosby and Danny Kaye. Contains discriminatory content.</desc>
+    <date>1954</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fe26f2a9-2f3a-43a3-aa00-5c71c44d1f2e/16-9" />
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/10295ee1-abb2-4e49-8c7c-ffd345b733d4/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>U</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206135000 +0000" stop="20261206155500 +0000">
-    <title lang="en">Murder By Numbers</title>
-    <desc lang="en">Sandra Bullock is the seasoned cop on the trail of the privileged high-schoolers who think they've committed the perfect crime. Psychological thriller with Ryan Gosling.</desc>
-    <date>2002</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210071000 +0000" stop="20261210090500 +0000">
+    <title lang="en">Nativity!</title>
+    <desc lang="en">An uptight teacher's lie about Hollywood watching his class's nativity play spreads through his struggling school, boosting everyone's self-esteem. Festive heart warmer.</desc>
+    <date>2009</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/8fdddf92-eb07-4250-a308-628d63d0c6d1/16-9" />
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/a9ba8e60-d4aa-4b59-b1fb-74dbb690646d/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>U</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206155500 +0000" stop="20261206180000 +0000">
-    <title lang="en">No Country For Old Men</title>
-    <desc lang="en">After stealing $2million in drug money, Josh Brolin is hunted by ruthless psychotic Javier Bardem. Oscar-winning crime thriller. Strong bloody violence/strong language.</desc>
-    <date>2007</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210090500 +0000" stop="20261210105000 +0000">
+    <title lang="en">Arthur Christmas</title>
+    <desc lang="en">Santa's clumsy son Arthur must save the day when his dad's present delivery system misses someone out. Festive animation with the voices of James McAvoy and Bill Nighy.</desc>
+    <date>2011</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/52a6b9ce-6cc3-4d27-856f-d6de22e6ba37/16-9" />
+    <category lang="en">Animation</category>
+    <icon src="https://images.metadata.sky.com/pd-image/07fa32cf-7014-4927-9f51-0f7302e0a72b/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>U</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206180000 +0000" stop="20261206200000 +0000">
-    <title lang="en">The Untouchables</title>
-    <desc lang="en">The late Sean Connery stars alongside Kevin Costner as they set out to bring down Al Capone.</desc>
-    <date>1987</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210105000 +0000" stop="20261210124000 +0000">
+    <title lang="en">Dr. Seuss' How The Grinch Stole...</title>
+    <desc lang="en">Jim Carrey is the grouchy green meany who hates Christmas and plots to steal it from the people of Whoville. Heartwarming adaptation of Dr Seuss's evergreen tale.</desc>
+    <date>2000</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/3c78c942-6104-48a4-a0b8-d1c9c8ff6292/16-9" />
+    <category lang="en">Family</category>
+    <icon src="https://images.metadata.sky.com/pd-image/0b20a9d3-7000-36e0-8025-be4a6c93ff16/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206200000 +0000" stop="20261206222500 +0000">
-    <title lang="en">Detroit</title>
-    <desc lang="en">Trigger-happy cops descend on the Algiers Motel as riots sweep through 1967 Detroit. Unflinching drama from Kathryn Bigelow.</desc>
-    <date>2017</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210124000 +0000" stop="20261210141000 +0000">
+    <title lang="en">The Grinch</title>
+    <desc lang="en">The grumpy old Grinch hatches a dastardly scheme to ruin Christmas in Whoville. Animated Dr Seuss adaptation with the voices of Benedict Cumberbatch and Pharrell Williams.</desc>
+    <date>2018</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/fe26f2a9-2f3a-43a3-aa00-5c71c44d1f2e/16-9" />
+    <category lang="en">Animation</category>
+    <icon src="https://images.metadata.sky.com/pd-image/5e849cb3-c88a-46e9-8236-d1b867e201fb/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>U</value>
     </rating>
   </programme>
-  <programme channel="Sky.Thriller.HD.uk" start="20261206222500 +0000" stop="20261207002500 +0000">
-    <title lang="en">Revolver</title>
-    <desc lang="en">After seven years inside, conman Jason Statham is determined to take revenge on mob boss Ray Liotta. Crime thriller from director Guy Ritchie. Strong language/violence.</desc>
-    <date>2005</date>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210141000 +0000" stop="20261210155000 +0000">
+    <title lang="en">Genie</title>
+    <desc lang="en">Richard Curtis' Sky Original festive comedy about a genie, a man and landing a chance to fix the mess you've made of life. Melissa McCarthy and Paapa Essiedu star.</desc>
+    <date>2023</date>
     <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://images.metadata.sky.com/pd-image/0c02546e-5eec-47e4-9f3a-ba0cc365e62b/16-9" />
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3d4ab379-f70d-3bb5-95fb-847ddb4cf925/16-9" />
     <rating system="UK">
-      <value>15</value>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210155000 +0000" stop="20261210174000 +0000">
+    <title lang="en">Last Christmas</title>
+    <desc lang="en">Down-on-her-luck Kate accepts a job as a department store elf. When she meets Tom, her life dramatically changes direction. Emilia Clarke stars.</desc>
+    <date>2019</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/22bf797c-9897-4e67-ab1d-877b1ec2cbac/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210174000 +0000" stop="20261210200000 +0000">
+    <title lang="en">The Holiday</title>
+    <desc lang="en">In need of a romantic reboot, Cameron Diaz and Kate Winslet swap countries to meet the men of their dreams, Jude Law and Jack Black. Seasonal romcom. Strong language/sex.</desc>
+    <date>2006</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/d5b260e7-eb89-42f6-b6c5-ab81a14e387d/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210200000 +0000" stop="20261210220000 +0000">
+    <title lang="en">You've Got Mail</title>
+    <desc lang="en">Romcom royalty Tom Hanks and Meg Ryan are rival booksellers unaware that they are also anonymous e-mail amours. Novel romance from the director of Sleepless in Seattle.</desc>
+    <date>1998</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/451789e4-afc2-4957-8bfa-fd6e5d0db1c6/16-9" />
+    <rating system="UK">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210220000 +0000" stop="20261210235000 +0000">
+    <title lang="en">Sleepless In Seattle</title>
+    <desc lang="en">Lonely widower Tom Hanks becomes a reluctant radio star when his young son calls in to a talk show requesting him a new wife. Classic Nora Ephron romcom with Meg Ryan.</desc>
+    <date>1993</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/39c3e748-4c3f-478e-9909-849e031fd260/16-9" />
+    <rating system="UK">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sky.Cinema.Select.uk" start="20261210235000 +0000" stop="20261211014500 +0000">
+    <title lang="en">Almost Christmas</title>
+    <desc lang="en">Crowd-pleasing festive comedy starring Danny Glover as the widowed patriarch of a dysfunctional clan gathering together for the holidays. With Oscar winner Mo'Nique.</desc>
+    <date>2016</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dc29a045-d65b-475c-ad93-79dd24730134/16-9" />
+    <rating system="UK">
+      <value>12</value>
     </rating>
   </programme>
   <programme channel="Sky.Thriller.HD.uk" start="20261207002500 +0000" stop="20261207023000 +0000">
@@ -2790,207 +2646,148 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261206205500 +0000" stop="20261206224000 +0000">
-    <title lang="en">The Super Mario Galaxy Movie</title>
-    <desc lang="en">Mario and Luigi make a new friend, green dinosaur Yoshi, as they continue their travels through various regions. Princess Peach, ruler of Mushroom Kingdom, and her loyal subject Toad join the Brooklyn-based plumbers on a quest to rescue kidnapped Princess Rosalina from the clutches of Bowser Jr. Animated adventure, featuring the voices of Chris Pratt, Anya Taylor-Joy and Brie Larson.</desc>
-    <credits>
-      <actor>Chris Pratt</actor>
-      <actor>Anya Taylor-Joy</actor>
-      <actor>Brie Larson</actor>
-      <actor>Jack Black</actor>
-      <actor>Benny Safdie</actor>
-      <actor>Keegan-Michael Key</actor>
-      <actor>Aaron Horvath</actor>
-      <actor>Michael Jelenic</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/74aefc14-95ad-5db1-8dc8-6b36443cd1f0.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210002000 +0000" stop="20261210021500 +0000">
+    <title lang="en">Caught Stealing</title>
+    <desc lang="en">When his neighbour asks him to take care of his cat, a former baseball-prodigy-turned bartender finds himself caught up with gangsters.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/bcb2bf95-0b25-4eb1-8c61-50f05a1ac49f/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261206224000 +0000" stop="20261207002000 +0000">
-    <title lang="en">Dog Man</title>
-    <desc lang="en">A half-human canine is sworn to protect and serve as he faces feline supervillain Petey the Cat. Animated comedy, with the voices of Pete Davidson, Poppy Liu, Lil Rel Howery and Isla Fisher.</desc>
-    <credits>
-      <actor>Pete Davidson</actor>
-      <actor>Poppy Liu</actor>
-      <actor>Lil Rel Howery</actor>
-      <actor>Isla Fisher</actor>
-      <actor>Billy Boyd</actor>
-      <actor>Peter Hastings</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/e395e9ec-bcbd-523a-8d74-9bd3c8b9620b.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210021500 +0000" stop="20261210041000 +0000">
+    <title lang="en">Along Came A Spider</title>
+    <desc lang="en">Still recovering from his partner's death, forensic psychologist Morgan Freeman reluctantly returns to the job to hunt a killer. Strong language/violence/flashing images.</desc>
+    <date>2001</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/b8fb4db3-fffd-40a3-8764-a8ee74c96b86/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207002000 +0000" stop="20261207021000 +0000">
-    <title lang="en">Happy Feet</title>
-    <desc lang="en">A young penguin disappoints his fellow seabirds with his inability to sing - but instead he displays a remarkable talent for tap dancing. However, his elders refuse to accept this outlandish behaviour and send the youngster into exile, marking the start of a wonderful journey. Animated adventure, with the voices of Elijah Wood, Robin Williams, Nicole Kidman and Hugh Jackman.</desc>
-    <credits>
-      <actor>Elijah Wood</actor>
-      <actor>Robin Williams</actor>
-      <actor>Nicole Kidman</actor>
-      <actor>Hugh Jackman</actor>
-      <actor>Brittany Murphy</actor>
-      <actor>Hugo Weaving</actor>
-      <actor>Carlos Alazraqui</actor>
-      <actor>Lombardo Boyar</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/90fea373-c5c3-5c36-9c46-5637822315a8.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210041000 +0000" stop="20261210054500 +0000">
+    <title lang="en">Hallow Road</title>
+    <desc lang="en">Two parents enter a race against time when they receive a distressing late-night phone call from their daughter after she caused a tragic car accident.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e5788ff5-9de8-4cb7-9821-bd8164a0f5a4/16-9" />
+    <rating system="UK">
+      <value>MP</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207021000 +0000" stop="20261207040000 +0000">
-    <title lang="en">Happy Feet Two</title>
-    <desc lang="en">A tap-dancing penguin goes searching for his missing son, but his search leads him to discover a drifting iceberg that threatens to destroy his colony. He sets out to unite all the birds in the Antarctic to avert the catastrophe. Animated musical comedy sequel, with the voices of Elijah Wood, Robin Williams, Ava Acres and Hank Azaria.</desc>
-    <credits>
-      <actor>Elijah Wood</actor>
-      <actor>Robin Williams</actor>
-      <actor>Ava Acres</actor>
-      <actor>Hank Azaria</actor>
-      <actor>Brad Pitt</actor>
-      <actor>Matt Damon</actor>
-      <actor>Hugo Weaving</actor>
-      <actor>Pink</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/6eee4bef-6174-5929-9dfa-a500f9787c6f.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210054500 +0000" stop="20261210075000 +0000">
+    <title lang="en">The Untouchables</title>
+    <desc lang="en">The late Sean Connery stars alongside Kevin Costner as they set out to bring down Al Capone.</desc>
+    <date>1987</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/3c78c942-6104-48a4-a0b8-d1c9c8ff6292/16-9" />
+    <rating system="UK">
+      <value>MP</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207040000 +0000" stop="20261207054500 +0000">
-    <title lang="en">Penguins of Madagascar</title>
-    <desc lang="en">Heroic flightless birds Skipper, Kowalski, Private and Rico uncover a plot to take over the world. Needing help to foil the evil scheme, they seek out a secret society of animal agents, led by a heroic wolf. Animated comedy spin-off, with the voices of Benedict Cumberbatch, John Malkovich and Tom McGrath.</desc>
-    <credits>
-      <actor>Benedict Cumberbatch</actor>
-      <actor>John Malkovich</actor>
-      <actor>Tom McGrath</actor>
-      <actor>Chris Miller</actor>
-      <actor>Christopher Knights</actor>
-      <actor>Conrad Vernon</actor>
-      <actor>Ken Jeong</actor>
-      <actor>Annet Mahendru</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/2d7d793f-fb59-5d11-add9-5cf35c44e2bb.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210075000 +0000" stop="20261210094000 +0000">
+    <title lang="en">Drop</title>
+    <desc lang="en">A widowed mother who goes to a restaurant to meet Henry, her charming date. However, her pleasant evening soon turns into a living nightmare.</desc>
+    <date>2025</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/e8f26c3d-cff9-439c-8a29-49fdebf746f9/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207054500 +0000" stop="20261207073500 +0000">
-    <title lang="en">The Lego Movie 2: The Second Part</title>
-    <desc lang="en">Five years after events of the first film, teenager Finn has rebuilt Bricksburg into a post-apocalyptic wasteland. When Emmet is plagued by a vision of an impending cataclysm, he and Lucy fight to protect their beloved city from invaders. Animated adventure, featuring the voices of Chris Pratt, Elizabeth Banks and Will Arnett.</desc>
-    <credits>
-      <actor>Chris Pratt</actor>
-      <actor>Elizabeth Banks</actor>
-      <actor>Will Arnett</actor>
-      <actor>Tiffany Haddish</actor>
-      <actor>Stephanie Beatriz</actor>
-      <actor>Mike Mitchell</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/c97cbd70-6d6b-53f3-bc87-19b28f302cd8.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210094000 +0000" stop="20261210115000 +0000">
+    <title lang="en">Safe House</title>
+    <desc lang="en">Sparks fly when CIA man Ryan Reynolds is tasked with keeping watch over murderous rogue agent Denzel Washington. Action thriller. Language/violence/flashing images.</desc>
+    <date>2012</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8e7d23f2-5d46-4f3c-994c-b4a2c1b3dbf5/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207073500 +0000" stop="20261207091000 +0000">
-    <title lang="en">The Secret Life of Pets</title>
-    <desc lang="en">When rivalry leaves them cast adrift on the streets of New York, two bickering hounds must put their differences aside and pull together. Animated adventure from the makers of Despicable Me, featuring the voices of Louis CK, Eric Stonestreet and Kevin Hart.</desc>
-    <credits>
-      <actor>Louis CK</actor>
-      <actor>Eric Stonestreet</actor>
-      <actor>Kevin Hart</actor>
-      <actor>Jenny Slate</actor>
-      <actor>Ellie Kemper</actor>
-      <actor>Albert Brooks</actor>
-      <actor>Chris Renaud</actor>
-      <actor>Yarrow Cheney</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/dc4c9148-8e71-5762-a828-a0df615dfb8f.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210115000 +0000" stop="20261210140500 +0000">
+    <title lang="en">The Accountant</title>
+    <desc lang="en">Action thriller starring Ben Affleck as a high-functioning autistic number-cruncher who moonlights as a money launderer for the mob. With Anna Kendrick and JK Simmons.</desc>
+    <date>2016</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/dd9c3d70-40d1-4c46-a6e9-bfaae4290db9/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207091000 +0000" stop="20261207104000 +0000">
-    <title lang="en">The Secret Life of Pets 2</title>
-    <desc lang="en">Max the terrier encounters canine-intolerant cows, hostile foxes and a scary turkey when he visits the countryside. Luckily for the lovable dog, he soon catches a break when he meets Rooster, a gruff farm dog who tries to cure the pooch of his neuroses. Animated sequel, featuring the voices of Patton Oswalt, Kevin Hart and Harrison Ford.</desc>
-    <credits>
-      <actor>Patton Oswalt</actor>
-      <actor>Kevin Hart</actor>
-      <actor>Harrison Ford</actor>
-      <actor>Eric Stonestreet</actor>
-      <actor>Jenny Slate</actor>
-      <actor>Tiffany Haddish</actor>
-      <actor>Lake Bell</actor>
-      <actor>Dana Carvey</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/c6e6cc04-5a7e-50c3-9d22-c3f51f329a0d.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210140500 +0000" stop="20261210160500 +0000">
+    <title lang="en">The Bank Job</title>
+    <desc lang="en">Crime caper with petty crook Jason Statham leading a gang of amateurs on a bank raid in 1971 London. Thriller based on real events. Strong language/violence/sex.</desc>
+    <date>2008</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/87d06076-0120-4ef1-abde-9bbea384e489/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207104000 +0000" stop="20261207122500 +0000">
-    <title lang="en">The Super Mario Galaxy Movie</title>
-    <desc lang="en">Mario and Luigi make a new friend, green dinosaur Yoshi, as they continue their travels through various regions. Princess Peach, ruler of Mushroom Kingdom, and her loyal subject Toad join the Brooklyn-based plumbers on a quest to rescue kidnapped Princess Rosalina from the clutches of Bowser Jr. Animated adventure, featuring the voices of Chris Pratt, Anya Taylor-Joy and Brie Larson.</desc>
-    <credits>
-      <actor>Chris Pratt</actor>
-      <actor>Anya Taylor-Joy</actor>
-      <actor>Brie Larson</actor>
-      <actor>Jack Black</actor>
-      <actor>Benny Safdie</actor>
-      <actor>Keegan-Michael Key</actor>
-      <actor>Aaron Horvath</actor>
-      <actor>Michael Jelenic</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/74aefc14-95ad-5db1-8dc8-6b36443cd1f0.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210160500 +0000" stop="20261210180000 +0000">
+    <title lang="en">The Bourne Supremacy</title>
+    <desc lang="en">Matt Damon returns as the amnesiac assassin, forced to abandon his quiet new life when he's framed for murder. Strong language/violence/flashing images.</desc>
+    <date>2004</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/443462dd-e33a-4baf-97a4-061b487da68b/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207122500 +0000" stop="20261207141500 +0000">
-    <title lang="en">Happy Feet</title>
-    <desc lang="en">A young penguin disappoints his fellow seabirds with his inability to sing - but instead he displays a remarkable talent for tap dancing. However, his elders refuse to accept this outlandish behaviour and send the youngster into exile, marking the start of a wonderful journey. Animated adventure, with the voices of Elijah Wood, Robin Williams, Nicole Kidman and Hugh Jackman.</desc>
-    <credits>
-      <actor>Elijah Wood</actor>
-      <actor>Robin Williams</actor>
-      <actor>Nicole Kidman</actor>
-      <actor>Hugh Jackman</actor>
-      <actor>Brittany Murphy</actor>
-      <actor>Hugo Weaving</actor>
-      <actor>Carlos Alazraqui</actor>
-      <actor>Lombardo Boyar</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/90fea373-c5c3-5c36-9c46-5637822315a8.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210180000 +0000" stop="20261210200000 +0000">
+    <title lang="en">The Bourne Ultimatum</title>
+    <desc lang="en">Amnesiac ex-assassin Jason Bourne tracks down the spooks responsible for turning him into a killer.</desc>
+    <date>2007</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/c1e9ec84-d39d-4d15-bccd-a08cc3f7d878/16-9" />
+    <rating system="UK">
+      <value>12</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207141500 +0000" stop="20261207160000 +0000">
-    <title lang="en">Happy Feet Two</title>
-    <desc lang="en">A tap-dancing penguin goes searching for his missing son, but his search leads him to discover a drifting iceberg that threatens to destroy his colony. He sets out to unite all the birds in the Antarctic to avert the catastrophe. Animated musical comedy sequel, with the voices of Elijah Wood, Robin Williams, Ava Acres and Hank Azaria.</desc>
-    <credits>
-      <actor>Elijah Wood</actor>
-      <actor>Robin Williams</actor>
-      <actor>Ava Acres</actor>
-      <actor>Hank Azaria</actor>
-      <actor>Brad Pitt</actor>
-      <actor>Matt Damon</actor>
-      <actor>Hugo Weaving</actor>
-      <actor>Pink</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/6eee4bef-6174-5929-9dfa-a500f9787c6f.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210200000 +0000" stop="20261210215000 +0000">
+    <title lang="en">How to Make A Killing</title>
+    <desc lang="en">Disowned at birth by his wealthy family, Glen Powell will stop at nothing to reclaim his inheritance, no matter who stands in his way.</desc>
+    <date>2026</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/339bddc9-5529-44f1-99fe-8a2f6cd54ebe/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207160000 +0000" stop="20261207175000 +0000">
-    <title lang="en">Sing</title>
-    <desc lang="en">In a city of humanoid animals, a hustling koala's attempt to save his theatre with a singing competition becomes grander than he anticipates, while the finalists of the contest find that their lives will never be the same again. Animated comedy, with the voices of Matthew McConaughey, Reese Witherspoon, Seth MacFarlane, Scarlett Johansson, John C Reilly, Taron Egerton, Jennifer Saunders and Jennifer Hudson.</desc>
-    <credits>
-      <actor>Matthew McConaughey</actor>
-      <actor>Reese Witherspoon</actor>
-      <actor>Seth MacFarlane</actor>
-      <actor>Scarlett Johansson</actor>
-      <actor>John C Reilly</actor>
-      <actor>Taron Egerton</actor>
-      <actor>Tori Kelly</actor>
-      <actor>Jennifer Saunders</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/071a5e2d-8451-52a9-9e94-478bbd2d5745.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210215000 +0000" stop="20261210235500 +0000">
+    <title lang="en">Mr. &amp; Mrs. Smith</title>
+    <desc lang="en">Brad Pitt and Angelina Jolie are the married assassins facing off in a super-sexy shoot 'em up. Action comedy. Contains strong language/violence/flashing images.</desc>
+    <date>2005</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/6845fae2-86dc-4d46-a701-e47d3619bdc7/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
-  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207175000 +0000" stop="20261207194000 +0000">
-    <title lang="en">The Lego Movie 2: The Second Part</title>
-    <desc lang="en">Five years after events of the first film, teenager Finn has rebuilt Bricksburg into a post-apocalyptic wasteland. When Emmet is plagued by a vision of an impending cataclysm, he and Lucy fight to protect their beloved city from invaders. Animated adventure, featuring the voices of Chris Pratt, Elizabeth Banks and Will Arnett.</desc>
-    <credits>
-      <actor>Chris Pratt</actor>
-      <actor>Elizabeth Banks</actor>
-      <actor>Will Arnett</actor>
-      <actor>Tiffany Haddish</actor>
-      <actor>Stephanie Beatriz</actor>
-      <actor>Mike Mitchell</actor>
-    </credits>
-    <category lang="en">Film</category>
-    <icon src="https://tv.assets.pressassociation.io/c97cbd70-6d6b-53f3-bc87-19b28f302cd8.jpg" />
+  <programme channel="Sky.Thriller.HD.uk" start="20261210235500 +0000" stop="20261211020000 +0000">
+    <title lang="en">Safe House</title>
+    <desc lang="en">Sparks fly when CIA man Ryan Reynolds is tasked with keeping watch over murderous rogue agent Denzel Washington. Action thriller. Language/violence/flashing images.</desc>
+    <date>2012</date>
+    <category lang="en">Movie</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://images.metadata.sky.com/pd-image/8e7d23f2-5d46-4f3c-994c-b4a2c1b3dbf5/16-9" />
+    <rating system="UK">
+      <value>15</value>
+    </rating>
   </programme>
   <programme channel="Sky.Cinema.Hits.HD.uk" start="20261207194000 +0000" stop="20261207212500 +0000">
     <title lang="en">The Super Mario Galaxy Movie</title>
@@ -3487,6 +3284,240 @@
     </credits>
     <category lang="en">Film</category>
     <icon src="https://tv.assets.pressassociation.io/1828d2e2-70e5-5161-8e69-e683773bd181.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210000000 +0000" stop="20261210013000 +0000">
+    <title lang="en">The SpongeBob Movie: Search for SquarePants</title>
+    <desc lang="en">SpongeBob journeys to the ocean's depths to face the Flying Dutchman's ghost, encountering challenges and uncovering marine mysteries. Animation, with the voices of Tom Kenny, Bill Fagerbakke and Mark Hamill.</desc>
+    <credits>
+      <actor>Tom Kenny</actor>
+      <actor>Bill Fagerbakke</actor>
+      <actor>Mark Hamill</actor>
+      <actor>Clancy Brown</actor>
+      <actor>Rodger Bumpass</actor>
+      <actor>Derek Drymon</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/1fc2dbed-9ae6-5035-84cc-c8654d8bb3d2.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210013000 +0000" stop="20261210030500 +0000">
+    <title lang="en">Monsters vs Aliens</title>
+    <desc lang="en">A woman is exposed to radiation from a meteorite that causes her to grow to an enormous size during her wedding. She is captured by the military and held prisoner with an assortment of strange creatures - but when aliens invade, these freaks of nature are the only ones capable of saving the world. Animated sci-fi comedy, with the voices of Reese Witherspoon and Hugh Laurie.</desc>
+    <credits>
+      <actor>Reese Witherspoon</actor>
+      <actor>Seth Rogen</actor>
+      <actor>Hugh Laurie</actor>
+      <actor>Will Arnett</actor>
+      <actor>Kiefer Sutherland</actor>
+      <actor>Rainn Wilson</actor>
+      <actor>Stephen Colbert</actor>
+      <actor>Paul Rudd</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/73cd3e22-eca7-54fd-9bf5-8f53da1e5726.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210030500 +0000" stop="20261210044000 +0000">
+    <title lang="en">Wallace &amp; Gromit in The Curse of the Were-Rabbit</title>
+    <desc lang="en">Inventor Wallace and his canine sidekick Gromit have set up a pest-control service, and are called in to stop rabbits overrunning a garden show. However, the pair are overwhelmed when a destructive giant bunny arrives on the scene, while an interfering aristocrat contrives to make matters worse. Nick Park's Oscar-winning animated adventure, with the voices of Peter Sallis, Ralph Fiennes and Helena Bonham Carter.</desc>
+    <credits>
+      <actor>Peter Sallis</actor>
+      <actor>Ralph Fiennes</actor>
+      <actor>Helena Bonham Carter</actor>
+      <actor>Peter Kay</actor>
+      <actor>Nicholas Smith</actor>
+      <actor>Liz Smith</actor>
+      <actor>John Thomson</actor>
+      <actor>Mark Gatiss</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/a3d4bc7f-7be6-521e-acad-2bf2a19da5ac.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210044000 +0000" stop="20261210061500 +0000">
+    <title lang="en">Fantastic Mr Fox</title>
+    <desc lang="en">A rebellious fox decides it is time to grow up and change his chicken-stealing ways for the sake of his wife and children. However, the presence of three wicked farmers near his woodland home proves a challenge he cannot resist. Stop-motion animated adventure based on the novel by Roald Dahl, with the voices of George Clooney, Meryl Streep, Jason Schwartzman and Bill Murray.</desc>
+    <credits>
+      <actor>George Clooney</actor>
+      <actor>Meryl Streep</actor>
+      <actor>Jason Schwartzman</actor>
+      <actor>Bill Murray</actor>
+      <actor>Wallace Wolodarsky</actor>
+      <actor>Eric Chase Anderson</actor>
+      <actor>Michael Gambon</actor>
+      <actor>Willem Dafoe</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/87d3b6a4-c3aa-52a9-b060-9334a2f7db51.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210061500 +0000" stop="20261210075000 +0000">
+    <title lang="en">Chicken Run</title>
+    <desc lang="en">A headstrong chicken and her fellow fowls ponder how to escape from a grim Yorkshire farm before the evil farmer's wife can turn them into pies. Luckily, help arrives in the form of a heroic American rooster who promises to show them how to fly. Nick Park's animated comedy, with the voices of Mel Gibson, Julia Sawalha, Miranda Richardson and Jane Horrocks.</desc>
+    <credits>
+      <actor>Mel Gibson</actor>
+      <actor>Julia Sawalha</actor>
+      <actor>Miranda Richardson</actor>
+      <actor>Jane Horrocks</actor>
+      <actor>Lynn Ferguson</actor>
+      <actor>Imelda Staunton</actor>
+      <actor>Benjamin Whitrow</actor>
+      <actor>Anthony Haygarth</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/d7985abb-c359-5f7d-b3ba-d98e39294003.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210075000 +0000" stop="20261210092500 +0000">
+    <title lang="en">The Pirates! In an Adventure with Scientists!</title>
+    <desc lang="en">The bungling leader of a band of inept buccaneers is determined to prove his worth to his rivals and win the coveted Pirate of the Year award. An encounter with the naturalist Charles Darwin gives him the chance to pull off a daring crime - if he can survive coming face to face with the pirate-hating Queen Victoria. Animated comedy, with the voices of Hugh Grant, Martin Freeman, Imelda Staunton and David Tennant.</desc>
+    <credits>
+      <actor>Hugh Grant</actor>
+      <actor>Martin Freeman</actor>
+      <actor>Imelda Staunton</actor>
+      <actor>David Tennant</actor>
+      <actor>Jeremy Piven</actor>
+      <actor>Salma Hayek</actor>
+      <actor>Lenny Henry</actor>
+      <actor>Brian Blessed</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/b2e8755c-c81e-5090-9635-d438565e10ec.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210092500 +0000" stop="20261210110000 +0000">
+    <title lang="en">Trolls World Tour</title>
+    <desc lang="en">Poppy and Branch discover there are different troll tribes scattered over six different lands. Each tribe is also devoted to different kinds of music - funk, country, techno, classical, pop and rock. When rockers Queen Barb and King Thrash decide to destroy the other music, Poppy and Branch embark on a mission to unite the trolls and save the diverse melodies from becoming extinct. Animated adventure, with the voices of Anna Kendrick, Justin Timberlake and Rachel Bloom.</desc>
+    <credits>
+      <actor>Anna Kendrick</actor>
+      <actor>Justin Timberlake</actor>
+      <actor>Rachel Bloom</actor>
+      <actor>James Corden</actor>
+      <actor>Kelly Clarkson</actor>
+      <actor>Mary J. Blige</actor>
+      <actor>Ron Funches</actor>
+      <actor>Zooey Deschanel</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/7c0c75dd-d21a-5d69-a658-9a85d7cc384c.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210110000 +0000" stop="20261210124500 +0000">
+    <title lang="en">The Super Mario Galaxy Movie</title>
+    <desc lang="en">Mario and Luigi make a new friend, green dinosaur Yoshi, as they continue their travels through various regions. Princess Peach, ruler of Mushroom Kingdom, and her loyal subject Toad join the Brooklyn-based plumbers on a quest to rescue kidnapped Princess Rosalina from the clutches of Bowser Jr. Animated adventure, featuring the voices of Chris Pratt, Anya Taylor-Joy and Brie Larson.</desc>
+    <credits>
+      <actor>Chris Pratt</actor>
+      <actor>Anya Taylor-Joy</actor>
+      <actor>Brie Larson</actor>
+      <actor>Jack Black</actor>
+      <actor>Benny Safdie</actor>
+      <actor>Keegan-Michael Key</actor>
+      <actor>Aaron Horvath</actor>
+      <actor>Michael Jelenic</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/74aefc14-95ad-5db1-8dc8-6b36443cd1f0.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210124500 +0000" stop="20261210142500 +0000">
+    <title lang="en">The Boss Baby</title>
+    <desc lang="en">A youngster believes his baby brother is actually a power-hungry tycoon sent to destroy his perfect family life. However, the duo must put aside their differences and work together when they uncover a plot to sabotage the company their parents work for. Animated comedy, featuring the voices of Alec Baldwin, Steve Buscemi, Jimmy Kimmel and Lisa Kudrow.</desc>
+    <credits>
+      <actor>Alec Baldwin</actor>
+      <actor>Steve Buscemi</actor>
+      <actor>Jimmy Kimmel</actor>
+      <actor>Lisa Kudrow</actor>
+      <actor>Tobey Maguire</actor>
+      <actor>Miles Bakshi</actor>
+      <actor>James McGrath</actor>
+      <actor>Conrad Vernon</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/a722858b-a05d-56f3-bdc7-529686febfd8.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210142500 +0000" stop="20261210160000 +0000">
+    <title lang="en">Smurfs: The Lost Village</title>
+    <desc lang="en">A mysterious map sends Smurfette, Brainy, Clumsy and Hefty on a quest into the Forbidden Forest, leading to the discovery of the biggest secret in Smurf history. Animated adventure, with the voices of Demi Lovato, Julia Roberts, Rainn Wilson and Joe Manganiello.</desc>
+    <credits>
+      <actor>Demi Lovato</actor>
+      <actor>Julia Roberts</actor>
+      <actor>Rainn Wilson</actor>
+      <actor>Joe Manganiello</actor>
+      <actor>Jack McBrayer</actor>
+      <actor>Kelly Asbury</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/07563096-8a06-5c03-8dc4-da8869e257dc.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210160000 +0000" stop="20261210180000 +0000">
+    <title lang="en">Spider-Man: Into the Spider-Verse</title>
+    <desc lang="en">After being bitten by a radioactive arachnid, student Miles Morales develops incredible abilities, and becomes a version of Spider-Man. When a super collider device opens a gateway to other dimensions, Miles crosses paths with five counterparts to stop a threat for all realities. Oscar-winning animated adventure, with the voices of Shameik Moore and Nicolas Cage.</desc>
+    <credits>
+      <actor>Shameik Moore</actor>
+      <actor>Nicolas Cage</actor>
+      <actor>Jake Johnson</actor>
+      <actor>Hailee Steinfeld</actor>
+      <actor>Mahershala Ali</actor>
+      <actor>Brian Tyree Henry</actor>
+      <actor>Lily Tomlin</actor>
+      <actor>Kathryn Hahn</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/eb521b8f-9c21-546b-b15b-049422394384.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210180000 +0000" stop="20261210194500 +0000">
+    <title lang="en">The Super Mario Galaxy Movie</title>
+    <desc lang="en">Mario and Luigi make a new friend, green dinosaur Yoshi, as they continue their travels through various regions. Princess Peach, ruler of Mushroom Kingdom, and her loyal subject Toad join the Brooklyn-based plumbers on a quest to rescue kidnapped Princess Rosalina from the clutches of Bowser Jr. Animated adventure, featuring the voices of Chris Pratt, Anya Taylor-Joy and Brie Larson.</desc>
+    <credits>
+      <actor>Chris Pratt</actor>
+      <actor>Anya Taylor-Joy</actor>
+      <actor>Brie Larson</actor>
+      <actor>Jack Black</actor>
+      <actor>Benny Safdie</actor>
+      <actor>Keegan-Michael Key</actor>
+      <actor>Aaron Horvath</actor>
+      <actor>Michael Jelenic</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/74aefc14-95ad-5db1-8dc8-6b36443cd1f0.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210194500 +0000" stop="20261210212000 +0000">
+    <title lang="en">Dog Man</title>
+    <desc lang="en">A half-human canine is sworn to protect and serve as he faces feline supervillain Petey the Cat. Animated comedy, with the voices of Pete Davidson, Poppy Liu, Lil Rel Howery and Isla Fisher.</desc>
+    <credits>
+      <actor>Pete Davidson</actor>
+      <actor>Poppy Liu</actor>
+      <actor>Lil Rel Howery</actor>
+      <actor>Isla Fisher</actor>
+      <actor>Billy Boyd</actor>
+      <actor>Peter Hastings</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/e395e9ec-bcbd-523a-8d74-9bd3c8b9620b.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210212000 +0000" stop="20261210231000 +0000">
+    <title lang="en">Happy Feet</title>
+    <desc lang="en">A young penguin disappoints his fellow seabirds with his inability to sing - but instead he displays a remarkable talent for tap dancing. However, his elders refuse to accept this outlandish behaviour and send the youngster into exile, marking the start of a wonderful journey. Animated adventure, with the voices of Elijah Wood, Robin Williams, Nicole Kidman and Hugh Jackman.</desc>
+    <credits>
+      <actor>Elijah Wood</actor>
+      <actor>Robin Williams</actor>
+      <actor>Nicole Kidman</actor>
+      <actor>Hugh Jackman</actor>
+      <actor>Brittany Murphy</actor>
+      <actor>Hugo Weaving</actor>
+      <actor>Carlos Alazraqui</actor>
+      <actor>Lombardo Boyar</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/90fea373-c5c3-5c36-9c46-5637822315a8.jpg" />
+  </programme>
+  <programme channel="Sky.Cinema.Hits.HD.uk" start="20261210231000 +0000" stop="20261211005500 +0000">
+    <title lang="en">Happy Feet Two</title>
+    <desc lang="en">A tap-dancing penguin goes searching for his missing son, but his search leads him to discover a drifting iceberg that threatens to destroy his colony. He sets out to unite all the birds in the Antarctic to avert the catastrophe. Animated musical comedy sequel, with the voices of Elijah Wood, Robin Williams, Ava Acres and Hank Azaria.</desc>
+    <credits>
+      <actor>Elijah Wood</actor>
+      <actor>Robin Williams</actor>
+      <actor>Ava Acres</actor>
+      <actor>Hank Azaria</actor>
+      <actor>Brad Pitt</actor>
+      <actor>Matt Damon</actor>
+      <actor>Hugo Weaving</actor>
+      <actor>Pink</actor>
+    </credits>
+    <category lang="en">Film</category>
+    <icon src="https://tv.assets.pressassociation.io/6eee4bef-6174-5929-9dfa-a500f9787c6f.jpg" />
   </programme>
   <channel id="MLB.Baseball.Dummy.us">
         <display-name lang="en">MLB Baseball</display-name>
